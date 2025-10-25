@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at center, #ffe6f9 0%, #ff77c0 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.text-container {
+  position: absolute;
+  bottom: 8%;
+  text-align: center;
+}
+
+.love-text {
+  font-size: 5em;
+  font-weight: 900;
+  background: linear-gradient(90deg, #00f0ff, #ff00ff, #ff9d00);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.7);
+  animation: glow 3s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    transform: rotateY(-10deg) scale(1);
+    text-shadow: 0 0 25px #fff, 0 0 40px #ff00ff;
+  }
+  to {
+    transform: rotateY(10deg) scale(1.1);
+    text-shadow: 0 0 50px #00f0ff, 0 0 90px #ff9d00;
+  }
+}
